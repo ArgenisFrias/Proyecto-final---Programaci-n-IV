@@ -1,0 +1,19 @@
+{
+  "modelo_final": "Regresion Lineal",
+  "entrenamiento": 223,
+  "prueba": 56,
+  "metricas": {
+    "Regresion Lineal": {
+      "MAE": 1809379.3852694235,
+      "RMSE": 2369040.035273106,
+      "R2": 0.914383419375805,
+      "MAE_CV": 1916753.3151207964
+    },
+    "Random Forest": {
+      "MAE": 1604680.4258928574,
+      "RMSE": 2115423.2862627674,
+      "R2": 0.9317334995590685,
+      "MAE_CV": 1999393.1815636363
+    }
+  }
+}

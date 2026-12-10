@@ -1,0 +1,16 @@
+2026-12-10 00:24:46,273 INFO Registros iniciales: 281
+2026-12-10 00:24:46,274 INFO Duplicados exactos eliminados: 1
+2026-12-10 00:24:46,276 INFO precio_dop no positivos: 0
+2026-12-10 00:24:46,276 INFO metros_cuadrados no positivos: 0
+2026-12-10 00:24:46,280 INFO habitaciones: 1 imputaciones con 1.0
+2026-12-10 00:24:46,280 INFO banos: 0 imputaciones con 1.0
+2026-12-10 00:24:46,280 INFO antiguedad_anios: 0 imputaciones con 3.0
+2026-12-10 00:24:46,281 INFO parqueos: 0 imputaciones con 2.0
+2026-12-10 00:24:46,281 INFO zona: 0 imputaciones con Evaristo Morales
+2026-12-10 00:24:46,281 INFO tipo_propiedad: 0 imputaciones con Apartamento
+2026-12-10 00:24:46,282 INFO estado_propiedad: 0 imputaciones con Bueno
+2026-12-10 00:24:46,282 INFO metros_cuadrados: 1 imputaciones con 179.0
+2026-12-10 00:24:46,282 INFO Filas sin precio excluidas: 1
+2026-12-10 00:24:46,285 INFO Fechas inválidas: 0
+2026-12-10 00:24:46,286 INFO Registros finales: 279
+2026-12-10 00:24:46,311 INFO ETL completado
